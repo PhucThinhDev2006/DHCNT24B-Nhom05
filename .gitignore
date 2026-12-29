@@ -1,34 +1,34 @@
 # Dependencies & Expo
-    node_modules/
-    .expo/
-    dist/
-    web-build/
-    expo-env.d.ts
+node_modules/
+.expo/
+dist/
+web-build/
+expo-env.d.ts
 
-    # Native & Build artifacts
-    *.orig.*
-    *.jks
-    *.p8
-    *.p12
-    *.key
-    *.mobileprovision
-    android/
-    ios/
+# Native & Build artifacts
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+android/
+ios/
 
-    # Logs & Environment secrets
-    npm-debug.*
-    yarn-debug.*
-    yarn-error.*
-    .env
-    .env.*
-    !.env.example
+# Logs & Environment secrets
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+.env
+.env.*
+!.env.example
 
-    # OS & Editor files
-    .DS_Store
-    Thumbs.db
-    .vscode/
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
 
-    # Tai lieu hoc tap cuc bo (KHONG day len repo nop bai)
-    Slide/
-    Mẫu BTL/
-    spec/
+# Tai lieu hoc tap cuc bo (KHONG day len repo nop bai)
+Slide/
+Mẫu BTL/
+spec/
