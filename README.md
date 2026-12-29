@@ -11,9 +11,36 @@ dấu bù cho **hôm qua**.
 - **Câu mở rộng:** Lịch nhiệt 12 tuần tự dựng bằng `View`, chạm vào từng ô để xem chi tiết ngày đó.
 - **Công nghệ:** React Native (Expo), TypeScript, React Navigation, SQLite (`expo-sqlite`).
 
-## 2. Phiên bản & Cài đặt *(sẽ cập nhật ở Bài 1)*
-- Expo SDK: *(cập nhật sau khi khởi tạo dự án)*
-- Hướng dẫn chạy: `npm install` → `npx expo start`
+## 2. Phiên bản & Hướng dẫn cài đặt, chạy ứng dụng
+
+### Môi trường & Phiên bản
+- **Expo SDK:** `58` (`expo ~58.1.5`)
+- **React Native:** `0.88.2` · **React:** `19.3.0`
+- **TypeScript:** `~6.0.3`
+- **Node.js:** `v24.x` (khuyến nghị Node.js LTS)
+- **Thiết bị chạy thử:** Điện thoại Android/iOS cài ứng dụng **Expo Go** (cùng mạng Wi-Fi với máy tính) hoặc **Android Emulator**
+
+### Các bước cài đặt và chạy
+```bash
+# 1. Lấy mã nguồn về máy
+git clone https://github.com/PhucThinhDev2006/DHCNT24B-Nhom05.git
+cd DHCNT24B-Nhom05
+
+# 2. Cài đặt thư viện phụ thuộc
+npm install
+
+# 3. Kiểm tra kiểu dữ liệu TypeScript (phải đạt 0 lỗi)
+npx tsc --noEmit
+
+# 4. Khởi chạy máy chủ phát triển Expo
+npx expo start
+```
+
+### Điều khiển khi chạy Expo
+- Quét mã QR hiển thị trên terminal bằng ứng dụng **Expo Go** trên điện thoại thật.
+- Nhấn phím `a` để mở trên **Android Emulator** (hoặc chạy `npm run android`).
+- Nhấn phím `i` để mở trên **iOS Simulator** (macOS) hoặc `r` để tải lại ứng dụng (*reload*).
+- Nhấn `Ctrl + C` để dừng máy chủ phát triển.
 
 ## 3. Quy trình Git của nhóm
 - Không commit/push trực tiếp lên `main`.
