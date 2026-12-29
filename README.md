@@ -77,20 +77,24 @@ Giảng viên hướng dẫn: **ThS. Nguyễn Tuấn Kiệt**
 ### Cấu trúc thư mục mã nguồn
 ```text
 DHCNT24B-Nhom05/
-├── App.tsx                  # Điểm khởi chạy ứng dụng
-├── app.json                 # Cấu hình Expo (ThoiQuen)
-├── package.json             # Phụ thuộc & scripts
-├── tsconfig.json            # Cấu hình TypeScript (strict)
-└── src/
-    ├── screens/             # 6 màn hình chính (Today, Stats, Settings, HabitDetail, HabitForm, DayDetail)
-    ├── components/          # UI tái sử dụng (HabitCard, ProgressBar, Heatmap12Weeks, ConfirmModal...)
-    ├── navigation/          # RootStackNavigator, MainTabs & kiểu tham số route
-    ├── context/             # HabitContext, ToastContext
-    ├── services/            # database.ts (SQLite 4 bảng), habitRepository.ts, demoSeeder.ts
-    ├── types/               # Domain models TypeScript (habit.ts)
-    ├── utils/               # dateUtils.ts, habitRules.ts, heatmapUtils.ts
-    ├── theme/               # Tệp design tokens dùng chung toàn app (theme.ts)
-    └── data/                # Danh mục mặc định & dữ liệu mẫu
+├── README.md                    # Tài liệu giới thiệu & hướng dẫn dự án
+├── .gitignore                   # Quy tắc bỏ qua file rác và tài liệu cục bộ
+└── TapTrung/                    # Thư mục mã nguồn ứng dụng Expo
+    ├── App.tsx                  # Điểm khởi chạy ứng dụng
+    ├── app.json                 # Cấu hình Expo (ThoiQuen)
+    ├── package.json             # Phụ thuộc & scripts
+    ├── tsconfig.json            # Cấu hình TypeScript (strict)
+    ├── assets/                  # Icon & hình ảnh ứng dụng
+    └── src/
+        ├── screens/             # 6 màn hình chính (Today, Stats, Settings, HabitDetail, HabitForm, DayDetail)
+        ├── components/          # UI tái sử dụng (HabitCard, ProgressBar, Heatmap12Weeks, ConfirmModal...)
+        ├── navigation/          # RootStackNavigator, MainTabs & kiểu tham số route
+        ├── context/             # HabitContext, ToastContext
+        ├── services/            # database.ts (SQLite 4 bảng), habitRepository.ts, demoSeeder.ts
+        ├── types/               # Domain models TypeScript (habit.ts)
+        ├── utils/               # dateUtils.ts, habitRules.ts, heatmapUtils.ts
+        ├── theme/               # Tệp design tokens dùng chung toàn app (theme.ts)
+        └── data/                # Danh mục mặc định & dữ liệu mẫu
 ```
 
 ---
@@ -103,9 +107,9 @@ DHCNT24B-Nhom05/
 
 ### Các lệnh cài đặt và khởi chạy
 ```bash
-# 1. Clone kho mã nguồn về máy
+# 1. Clone kho mã nguồn về máy và đi vào thư mục ứng dụng
 git clone https://github.com/PhucThinhDev2006/DHCNT24B-Nhom05.git
-cd DHCNT24B-Nhom05
+cd DHCNT24B-Nhom05/TapTrung
 
 # 2. Cài đặt toàn bộ thư viện phụ thuộc
 npm install
